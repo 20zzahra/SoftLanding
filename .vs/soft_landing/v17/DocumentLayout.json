@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\soft_landing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\soft_landing.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\areas\\admin\\controllers\\designationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\areas\\admin\\controllers\\designationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\migrations\\20260119122546_bilet17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\migrations\\20260119122546_bilet17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|c:\\users\\classtime\\desktop\\simulation\\ticket4\\soft_landing\\soft_landing\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F69B005F-6A83-4551-B7B9-506D71A83E79}|soft_landing\\soft_landing.csproj|solutionrelative:soft_landing\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Designation.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Models\\Designation.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Designation.cs",
+              "RelativeToolTip": "soft_landing\\Models\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:35:43.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260119122546_bilet17.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Migrations\\20260119122546_bilet17.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Migrations\\20260119122546_bilet17.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Migrations\\20260119122546_bilet17.cs",
+              "RelativeToolTip": "soft_landing\\Migrations\\20260119122546_bilet17.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:25:46.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Program.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Program.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Program.cs",
+              "RelativeToolTip": "soft_landing\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:45:37.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Worker.cs",
+              "RelativeToolTip": "soft_landing\\Models\\Worker.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:39:07.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "soft_landing\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:24:37.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\DAL\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "soft_landing\\DAL\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\DAL\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "soft_landing\\DAL\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:17:19.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "soft_landing\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T10:42:54.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "soft_landing",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\soft_landing.csproj",
+              "RelativeDocumentMoniker": "soft_landing\\soft_landing.csproj",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\soft_landing.csproj",
+              "RelativeToolTip": "soft_landing\\soft_landing.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T11:14:14.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DesignationController.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Controllers\\DesignationController.cs",
+              "RelativeDocumentMoniker": "soft_landing\\Areas\\Admin\\Controllers\\DesignationController.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Controllers\\DesignationController.cs",
+              "RelativeToolTip": "soft_landing\\Areas\\Admin\\Controllers\\DesignationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:41:12.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\appsettings.json",
+              "RelativeDocumentMoniker": "soft_landing\\appsettings.json",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\appsettings.json",
+              "RelativeToolTip": "soft_landing\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T11:52:52.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "soft_landing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "soft_landing\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACABAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T10:43:00.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "soft_landing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\Desktop\\Simulation\\Ticket4\\soft_landing\\soft_landing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "soft_landing\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T10:42:56.692Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1203,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
